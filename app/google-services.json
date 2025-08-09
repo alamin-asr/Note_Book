@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "932724314841",
+    "project_id": "my-application-64f58",
+    "storage_bucket": "my-application-64f58.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:932724314841:android:d940df0e283f353cdb64c8",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6YWcxG0zJ5j3JwHthyZZElaDBmwQmJho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
